@@ -1,0 +1,16 @@
+/* msin styling */
+body {
+    width: 50%;
+    max-width: 800px;
+    min-width: 400px;
+    margin: 0 auto;
+}
+
+.form input[type="number"] {
+    width: 200px;
+}
+
+.finalResult {
+    color: #fff;
+    padding: 3px;
+}

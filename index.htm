@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width initial-scale=1"/>
+    <meta name="author" content="NASIF AKEEM-OMOSANYA"/>
+    <meta name="description" content=""/>
+
+    <!--document title-->
+    <title>Number Guess | Game</title>
+
+    <!--external stylesheet-->
+    <link href="main.css" rel="stylesheet" type="text/css" />
+
+    <body>
+        <main>
+          <section>
+             <h1>Number Guess App</h1>
+
+             <div>
+                <p>We have selected a random number between 1 and 1000. Try to guess it in 1000 turns or fewer. </p>
+
+                <p>We'll tell you if your guess was too high or low too.</p>
+             </div>
+          </section>
+
+          <section>
+            <div class="form">
+              <label for="guessField">Guess a Number</label>
+
+              <input 
+                type="number"
+                min="1"
+                max="1000"
+                required
+                id="guessField"
+                class="guessField"
+              />
+
+              <input 
+                type="submit"
+                value="Submit Value"
+                class="submitGuess"
+              />
+            </div>
+
+            <div class="resultParams">
+              <p class="guesses"></p>
+              <p class="finalResult"></p>
+              <p class="lowOrHighGuess"></p>
+            </div>
+          </section>
+        </main>
+
+        <script>
+          let randomNumber = Math.floor(Math.random() * 1000) + 1;
+
+          const guesses = document.querySelector(".guesses");
+
+          const lastResult = document.querySelector(".finalResult");
+
+          const lowOrHighGuess = document.querySelector(".lowOrHighGuess");
+
+          const guessSubmit = document.querySelector(".submitGuess");
+
+          const guessField = document.querySelector(".guessField");
+
+          var guessCount = 1;
+          var resetButton;
+        </script>
+    </body>
+</html>
